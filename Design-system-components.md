@@ -1,5 +1,3 @@
-# Design system components
-
 This documentation is about the reusable components in `src/components`.
 
 ## Import
