@@ -1,11 +1,16 @@
 ## Colors
 
-| Thème | Couleur accent | Ambiance |
-|---|---|---|
-| Matrix (défaut) | #00ff41 (vert vif) | Terminal classique |
-| Amber | #ffb000 (ambre) | Vieux moniteur orange |
-| Cyan | #00e5ff (cyan) | Futuriste / cyberpunk |
-| Red | #ff3131 (rouge) | Danger / alerte |
+<img width="450" alt="Palette" src="https://github.com/user-attachments/assets/83076384-56cb-4fa9-b719-42954037e4b1" />
+
+
+| Name | Hex |
+|---|---|
+|Default|#00ff41|
+|Dim|#008f11|
+|Muted|#1a4d1a|
+|Accent|#00ffe7|
+|Error|#ff3131|
+
 
 ## Components
 
