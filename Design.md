@@ -1,6 +1,17 @@
+## Colors
+
+| Thème | Couleur accent | Ambiance |
+|---|---|---|
+| Matrix (défaut) | #00ff41 (vert vif) | Terminal classique |
+| Amber | #ffb000 (ambre) | Vieux moniteur orange |
+| Cyan | #00e5ff (cyan) | Futuriste / cyberpunk |
+| Red | #ff3131 (rouge) | Danger / alerte |
+
+## Components
+
 This documentation is about the reusable components in `src/components`.
 
-## Import
+### Import
 
 ```tsx
 import {
@@ -20,11 +31,11 @@ import {
 } from "./components";
 ```
 
-## Alert
+### Alert
 
 Affiche un message d'information, succès, warning ou erreur.
 
-### Props
+#### Props
 
 - `variant?: "info" | "success" | "warning" | "error"` (default: `"info"`)
 - `tag?: string` (remplace le tag affiché: `INFO`, `OK`, etc.)
@@ -32,7 +43,7 @@ Affiche un message d'information, succès, warning ou erreur.
 - `onHide?: () => void` (appelé quand l'utilisateur ferme l'alerte)
 - Toutes les props HTML d'un `div` (ex: `className`, `id`, `data-*`)
 
-### Exemple
+#### Exemple
 
 ```tsx
 <Alert variant="success">Profil mis a jour.</Alert>
@@ -41,24 +52,24 @@ Affiche un message d'information, succès, warning ou erreur.
 </Alert>
 ```
 
-## AuthForm
+### AuthForm
 
 Formulaire d'authentification complet (email + password).
 
-### Props
+#### Props
 
 - `mode?: "login" | "register"` (default: `"login"`)
 - `error?: string` (erreur externe affichee dans une `Alert`)
 - `onSubmit?: (data: { email: string; password: string }) => void`
 
-### Comportement
+#### Comportement
 
 - Validation locale:
 - email et mot de passe requis
 - format email valide
 - Affiche une erreur locale si la validation echoue
 
-### Exemple
+#### Exemple
 
 ```tsx
 <AuthForm
@@ -69,42 +80,42 @@ Formulaire d'authentification complet (email + password).
 />
 ```
 
-## Avatar
+### Avatar
 
 Affiche une image de profil ou l'initiale du username.
 
-### Props
+#### Props
 
 - `username: string` (obligatoire)
 - `src?: string | null` (image)
 - `size?: "sm" | "md" | "lg" | "xl"` (default: `"md"`)
 - `className?: string`
 
-### Tailles
+#### Tailles
 
 - `sm`: 32px
 - `md`: 48px
 - `lg`: 64px
 - `xl`: 96px
 
-### Exemple
+#### Exemple
 
 ```tsx
 <Avatar username="jerome" />
 <Avatar username="jerome" src="/avatar.jpg" size="lg" />
 ```
 
-## Btn
+### Btn
 
 Bouton reutilisable avec variantes et tailles.
 
-### Props
+#### Props
 
 - `variant?: "primary" | "secondary" | "ghost" | "danger"` (default: `"primary"`)
 - `size?: "sm" | "md" | "lg"` (default: `"md"`)
 - Toutes les props HTML d'un `button` (`type`, `disabled`, `onClick`, `className`, etc.)
 
-### Exemple
+#### Exemple
 
 ```tsx
 <Btn variant="primary">Valider</Btn>
@@ -112,17 +123,17 @@ Bouton reutilisable avec variantes et tailles.
 <Btn variant="danger" disabled>Supprimer</Btn>
 ```
 
-## Container
+### Container
 
 Bloc visuel reutilisable avec variantes de style et label optionnel.
 
-### Props
+#### Props
 
 - `variant?: "default" | "panel" | "terminal"` (default: `"default"`)
 - `label?: string` (petit tag en haut du container)
 - Toutes les props HTML d'un `div`
 
-### Exemple
+#### Exemple
 
 ```tsx
 <Container variant="panel" label="stats">
@@ -130,34 +141,34 @@ Bloc visuel reutilisable avec variantes de style et label optionnel.
 </Container>
 ```
 
-## Heading
+### Heading
 
 Titre reutilisable (`h1` a `h4`) avec style terminal.
 
-### Props
+#### Props
 
 - `level?: 1 | 2 | 3 | 4` (default: `1`)
 - Toutes les props HTML d'un titre (`className`, etc.)
 
-### Exemple
+#### Exemple
 
 ```tsx
 <Heading level={1}>Leaderboard</Heading>
 <Heading level={3}>Section</Heading>
 ```
 
-## Input
+### Input
 
 Champ texte reutilisable avec variantes et gestion d'erreur visuelle.
 
-### Props
+#### Props
 
 - `variant?: "default" | "ghost"` (default: `"default"`)
 - `label?: string` (label integre au composant)
 - `error?: string` (message d'erreur affiche sous l'input)
 - Toutes les props HTML d'un `input` (`type`, `value`, `onChange`, `placeholder`, `disabled`, etc.)
 
-### Exemple
+#### Exemple
 
 ```tsx
 <Input
@@ -171,36 +182,36 @@ Champ texte reutilisable avec variantes et gestion d'erreur visuelle.
 <Input label="Password" type="password" error="Champ obligatoire" />
 ```
 
-## Label
+### Label
 
 Label texte simple pour associer un libelle a un champ.
 
-### Props
+#### Props
 
 - `htmlFor?: string`
 - Toutes les props HTML d'un `span`/`label` (`className`, etc.)
 
-### Exemple
+#### Exemple
 
 ```tsx
 <Label htmlFor="email">Email</Label>
 ```
 
-## List
+### List
 
 Liste generique pour afficher un tableau d'elements avec un rendu personnalise.
 
-### Props
+#### Props
 
 - `items: T[]` (chaque item doit contenir `id: string | number`)
 - `renderItem: (item: T, index: number) => React.ReactNode`
 - `className?: string`
 
-### Notes
+#### Notes
 
 - Chaque element est encapsule automatiquement dans un `Container`.
 
-### Exemple
+#### Exemple
 
 ```tsx
 type User = { id: number; name: string; score: number };
@@ -221,26 +232,26 @@ const users: User[] = [
 />
 ```
 
-## StatCard / StatItem / StatDivider
+### StatCard
 
 Composants pour afficher des statistiques en bloc.
 
-### StatCard Props
+#### StatCard Props
 
 - `label?: string`
 - `children: ReactNode`
 
-### StatItem Props
+#### StatItem Props
 
 - `label: string`
 - `value: string | number`
 - `accent?: boolean` (met la valeur en couleur accent)
 
-### StatDivider
+#### StatDivider
 
 - Pas de props
 
-### Exemple
+#### Exemple
 
 ```tsx
 <StatCard label="statistics">
@@ -252,18 +263,18 @@ Composants pour afficher des statistiques en bloc.
 </StatCard>
 ```
 
-## Text
+### Text
 
 Texte reutilisable avec variantes visuelles, tailles et balise HTML personnalisable.
 
-### Props
+#### Props
 
 - `variant?: "default" | "dim" | "muted" | "accent" | "error" | "prompt"` (default: `"default"`)
 - `size?: "xs" | "sm" | "base"` (default: `"sm"`)
 - `as?: "p" | "span" | "label" | "li"` (default: `"p"`)
 - Toutes les props HTML standard de l'element rendu
 
-### Exemple
+#### Exemple
 
 ```tsx
 <Text>Texte par defaut</Text>
@@ -272,7 +283,7 @@ Texte reutilisable avec variantes visuelles, tailles et balise HTML personnalisa
 <Text variant="prompt">Commande prete</Text>
 ```
 
-## Bonnes pratiques
+### Bonnes pratiques
 
 - Preferer l'import depuis `src/components/index.ts`.
 - Utiliser `className` pour des ajustements ponctuels sans dupliquer les composants.
