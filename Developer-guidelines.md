@@ -1,33 +1,91 @@
-## General
+## Général
 
-> ⚠️ Avant de modifier du code existant, prends le temps de comprendre pourquoi il a été écrit ainsi. Une modification mal ciblée peut casser des comportements ailleurs.
+> ⚠️ Avant de modifier du code existant, comprends son contexte et son intention. Une correction locale peut introduire une régression globale.
 
-- Lis le contexte (fichier, module, PR associée) avant de toucher quoi que ce soit
-- Si tu n'es pas sûr de l'impact, demande ou ouvre une issue d'abord
-- Préfère une petite PR ciblée à une grosse PR qui touche à tout
+- Lire le module concerné, la PR associée et les impacts potentiels
+- Si l'impact n'est pas clair, ouvrir une issue de discussion avant d'implémenter
+- Préférer des PR petites et ciblées
 
-## Workflow Github
+## Workflow Git
 
 ### Branches
-- `main` — code stable et déployable uniquement
-- `dev` — branche d'intégration
-- `feat/<nom>` — nouvelle feature
-- `fix/<nom>` — correction de bug
+
+- `main` — code stable et déployable
+- `feat/<nom-court>` — nouvelle fonctionnalité
+- `fix/<nom-court>` — correction de bug
+- `chore/<nom-court>` — maintenance technique / docs / tooling
 
 ### Règles
-- **1 review obligatoire** avant de merger sur `main`
-- Pas de push direct sur `main` — toujours passer par une Pull Request
-- Les PR doivent être ouvertes sur `dev` ou `main` selon la maturité
 
-### Ouvrir une PR
-1. Crée ta branche depuis `dev` : `git checkout -b feat/mon-feature`
-2. Commits clairs et atomiques (une chose par commit)
-3. Ouvre une PR avec une description de ce que tu as fait et pourquoi
-4. Demande une review à un membre de l'équipe
-5. Adresse les commentaires avant de merger
+- Aucun push direct sur `main`
+- PR obligatoire pour merger sur `main`
+- 1 review minimum avant merge
+- Commits atomiques et messages explicites
+- Merge recommandé: **Squash and merge**
 
-### Merger
-- Utiliser **Squash and merge** pour garder un historique propre sur `main`
+### Commandes
+
+#### 1) Se synchroniser
+
+```bash
+git switch main
+git pull --rebase origin main
+```
+
+#### 2) Créer une branche de travail
+
+```bash
+git switch -c feat/auth-front
+# ou
+git switch -c fix/auth-error-message
+```
+
+#### 3) Travailler et committer
+
+```bash
+git status
+git add <file>
+git commit -m "feat(auth): <description>"
+```
+
+#### 4) Resynchroniser la branche avec `main`
+
+```bash
+git fetch origin
+git rebase origin/main
+```
+
+En cas de conflit:
+
+```bash
+git status
+# corriger les fichiers en conflit
+git add <file>
+git rebase --continue
+```
+
+#### 5) Pousser la branche
+
+```bash
+git push -u origin HEAD
+```
+
+#### 6) Ouvrir une PR
+
+Décrire: contexte, changements, impacts, tests effectués
+
+### Convention de messages de commit
+
+Format recommandé:
+
+```text
+type(scope): message court
+```
+
+Exemples:
+
+- `feat(auth): add jwt refresh endpoint`
+- `fix(api): handle missing avatar gracefully`
 
 ## Frontend
 
@@ -45,7 +103,7 @@ components/
 
 **Règle :** un composant "view" ne doit jamais appeler `fetch`, `socket`, ou gérer d'état local complexe. Il reçoit des données et émet des callbacks.
 
-### Composants modulaires et réutilisable
+### Composants modulaires et réutilisables
 
 Un composant doit pouvoir fonctionner indépendamment de son contexte d'utilisation.
 
