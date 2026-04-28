@@ -12,9 +12,20 @@
 |Error|#ff3131|
 
 
+```css
+  --color-black: #080808;
+  --color-default: #00ff41;
+  --color-danger: #ff3131;
+  --color-accent: #00ffe7;
+  --color-dim: #008f11;
+  --color-muted: #1a4d1a;
+  --color-glow: #39ff14;
+```
+
+
 ## Components
 
-This documentation is about the reusable components in `src/components`.
+> Cette documentation décrit les composants réutilisables de `src/components`.
 
 ### Import
 
@@ -64,14 +75,12 @@ Formulaire d'authentification complet (email + password).
 #### Props
 
 - `mode?: "login" | "register"` (default: `"login"`)
-- `error?: string` (erreur externe affichee dans une `Alert`)
+- `error?: string` (erreur externe affichée dans une `Alert`)
 - `onSubmit?: (data: { email: string; password: string }) => void`
 
 #### Comportement
 
-- Validation locale:
-- email et mot de passe requis
-- format email valide
+- Validation locale: email et mot de passe requis, format email valide
 - Affiche une erreur locale si la validation echoue
 
 #### Exemple
@@ -112,7 +121,7 @@ Affiche une image de profil ou l'initiale du username.
 
 ### Btn
 
-Bouton reutilisable avec variantes et tailles.
+Bouton réutilisable avec variantes et tailles.
 
 #### Props
 
@@ -130,7 +139,7 @@ Bouton reutilisable avec variantes et tailles.
 
 ### Container
 
-Bloc visuel reutilisable avec variantes de style et label optionnel.
+Bloc visuel réutilisable avec variantes de style et label optionnel.
 
 #### Props
 
@@ -148,7 +157,7 @@ Bloc visuel reutilisable avec variantes de style et label optionnel.
 
 ### Heading
 
-Titre reutilisable (`h1` a `h4`) avec style terminal.
+Titre réutilisable (`h1` à `h4`) avec style terminal.
 
 #### Props
 
@@ -164,13 +173,13 @@ Titre reutilisable (`h1` a `h4`) avec style terminal.
 
 ### Input
 
-Champ texte reutilisable avec variantes et gestion d'erreur visuelle.
+Champ texte réutilisable avec variantes et gestion d'erreur visuelle.
 
 #### Props
 
 - `variant?: "default" | "ghost"` (default: `"default"`)
 - `label?: string` (label integre au composant)
-- `error?: string` (message d'erreur affiche sous l'input)
+- `error?: string` (message d'erreur affiché sous l'input)
 - Toutes les props HTML d'un `input` (`type`, `value`, `onChange`, `placeholder`, `disabled`, etc.)
 
 #### Exemple
@@ -204,7 +213,7 @@ Label texte simple pour associer un libelle a un champ.
 
 ### List
 
-Liste generique pour afficher un tableau d'elements avec un rendu personnalise.
+Liste générique pour afficher un tableau d'éléments avec un rendu personnalisé.
 
 #### Props
 
@@ -270,7 +279,7 @@ Composants pour afficher des statistiques en bloc.
 
 ### Text
 
-Texte reutilisable avec variantes visuelles, tailles et balise HTML personnalisable.
+Texte réutilisable avec variantes visuelles, tailles et balise HTML personnalisable.
 
 #### Props
 
@@ -360,6 +369,6 @@ Layout à deux zones: contenu principal + sidebar.
 
 ## Bonnes pratiques
 
-- Preferer l'import depuis `src/components/index.ts`.
+- Préférer l'import depuis `src/components/index.ts`.
 - Utiliser `className` pour des ajustements ponctuels sans dupliquer les composants.
 - Garder ces composants "presentational" et mettre la logique dans les pages/features.
