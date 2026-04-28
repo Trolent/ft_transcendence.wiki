@@ -6,8 +6,8 @@ Jeu de frappe multijoueur en temps réel, avec backend NestJS, frontend React et
 
 ## Nav
 
-- [Developer guidelines](./Developer-guidelines.md) — conventions de code, règles d'équipe et workflow Git
-- [API routes](./API-routes.md) — routes HTTP exposées et conventions d'API
+- [Developer guidelines](./Developer-guidelines) — conventions de code, règles d'équipe et workflow Git
+- [API routes](./API-routes) — routes HTTP exposées et conventions d'API
 - [Auth](./Auth.md) — flux d'authentification et sécurité
 - [Data models](./Data-models.md) — modèles métiers et schéma de données
 - [Design](./Design.md) — palette et documentation des composants UI
