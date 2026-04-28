@@ -1,11 +1,5 @@
 > ⚠️ Ce wiki est la référence fonctionnelle et technique du projet. Toute décision technique impactante doit y être documentée.
 
-- [Developer](./Developer) — conventions, guidelines, workflow Git
-- [API](./API) — API routes
-- [Auth](./Auth) — flux d'authentification et sécurité
-- [Data](./Data) — data models
-- [Design](./Design) — color palette, UI components, layout
-
 ## Description
 
 Jeu de frappe multijoueur en temps réel, avec backend NestJS, frontend React et infrastructure Docker.
