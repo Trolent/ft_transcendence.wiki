@@ -1,10 +1,10 @@
 > ⚠️ Ce wiki est la référence fonctionnelle et technique du projet. Toute décision technique impactante doit y être documentée.
 
-- [Developer](./Developer) — conventions de code, règles d'équipe et workflow Git
+- [Developer](./Developer) — conventions, guidelines, workflow Git
 - [API](./API) — API routes
 - [Auth](./Auth) — flux d'authentification et sécurité
 - [Data](./Data) — data models
-- [Design](./Design) — palette et documentation des composants UI
+- [Design](./Design) — color palette, UI components, layout
 
 ## Description
 
