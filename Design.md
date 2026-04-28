@@ -288,7 +288,77 @@ Texte reutilisable avec variantes visuelles, tailles et balise HTML personnalisa
 <Text variant="prompt">Commande prete</Text>
 ```
 
-### Bonnes pratiques
+## Layout
+
+### Import
+
+```tsx
+import { PageLayout, PageWithSidebar } from "./layout";
+```
+
+### PageLayout
+
+Conteneur de page simple en colonne avec padding et espacement.
+
+#### Props
+
+- `children: ReactNode` (obligatoire)
+- `maxWidth?: string` (optionnel, ex: `"max-w-sm"`, `"max-w-3xl"`)
+
+#### Comportement
+
+- Si `maxWidth` est fourni, le contenu est centré horizontalement avec largeur limitée.
+- Sans `maxWidth`, le contenu prend toute la largeur disponible.
+
+#### Exemple
+
+```tsx
+<PageLayout>
+	<h1>Dashboard</h1>
+	<p>Contenu principal</p>
+</PageLayout>
+
+<PageLayout maxWidth="max-w-3xl">
+	<h1>Profil</h1>
+	<p>Section centrée</p>
+</PageLayout>
+```
+
+### PageWithSidebar
+
+Layout à deux zones: contenu principal + sidebar.
+
+#### Props
+
+- `children: ReactNode` (contenu principal)
+- `sidebar: ReactNode` (contenu de la sidebar)
+
+#### Comportement
+
+- Mobile: affichage en colonne.
+- `sm` et plus: affichage en ligne avec une sidebar de largeur fixe (`sm:w-64`).
+- L’ordre visuel est ajusté automatiquement entre mobile et desktop.
+
+#### Exemple
+
+```tsx
+<PageWithSidebar
+	sidebar={
+		<div>
+			<h3>Menu</h3>
+			<ul>
+				<li>Profil</li>
+				<li>Historique</li>
+			</ul>
+		</div>
+	}
+>
+	<h1>Play</h1>
+	<p>Contenu de la page</p>
+</PageWithSidebar>
+```
+
+## Bonnes pratiques
 
 - Preferer l'import depuis `src/components/index.ts`.
 - Utiliser `className` pour des ajustements ponctuels sans dupliquer les composants.
