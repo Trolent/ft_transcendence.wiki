@@ -1,18 +1,25 @@
-> ⚠️ Ceci est un guide de référence pour l'équipe. Merci de le mettre à jour régulièrement et de s'y référer en cas de doute.
+> ⚠️ Ce wiki est la référence fonctionnelle et technique du projet. Toute décision technique impactante doit y être documentée.
 
 ## Description
 
-Multiplayer web real-time typing game.
+Jeu de frappe multijoueur en temps réel, avec backend NestJS, frontend React et infrastructure Docker.
+
+## Nav
+
+- [Developer guidelines](./Developer-guidelines.md) — conventions de code, règles d'équipe et workflow Git
+- [API routes](./API-routes.md) — routes HTTP exposées et conventions d'API
+- [Auth](./Auth.md) — flux d'authentification et sécurité
+- [Data models](./Data-models.md) — modèles métiers et schéma de données
+- [Design](./Design.md) — palette et documentation des composants UI
 
 ## Features
 
-- **Auth** — Register/Login classique (JWT) + OAuth (Google, GitHub, 42)
-- **Profile** — Avatar, username, langue (EN/FR/ES), statistiques
-- **Game** — Course multijoueur en temps réel avec validation anti-triche côté serveur
-- **Leaderboard** — Classement global par WPM moyen, paginé
-- **Friends** — Demandes, acceptation, blocage
-- **Chat** — Messagerie en temps réel (MP)
-- **Internationalisation** — Interface disponible en EN, FR, ES via `react-i18next`
+- **Auth** — inscription/connexion (JWT) + OAuth (Google, GitHub, 42)
+- **Profil** — avatar, pseudo, langue (EN/FR/ES), statistiques
+- **Jeu** — course multijoueur temps réel avec validation anti-triche côté serveur
+- **Leaderboard** — classement global paginé (WPM moyen)
+- **Social** — amis (demandes, acceptation, blocage) + messagerie privée
+- **I18n** — interface localisée via `react-i18next`
 
 ## Stack
 
@@ -20,7 +27,7 @@ Multiplayer web real-time typing game.
 |---|---|
 | Frontend | React + Vite + TypeScript + Tailwind CSS |
 | Backend | NestJS (Node.js) |
-| Temps réel | Socket.io (WebSockets) |
+| Temps réel | Socket.IO (WebSockets) |
 | Base de données | PostgreSQL + Prisma ORM |
-| Auth | JWT + OAuth 2.0 (Google, GitHub, 42) via Passport.js |
-| Infrastructure | Docker Compose + Nginx (reverse proxy) |
+| Auth | JWT + OAuth 2.0 (Passport.js) |
+| Infra | Docker Compose + Nginx (reverse proxy) |
