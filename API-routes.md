@@ -1,24 +1,33 @@
+> Cette page référence les routes HTTP exposées par le backend.
+
+## Conventions
+
+- Préfixe API: `/api`
+- Authentification: `Authorization: Bearer <jwt>` pour les routes protégées
+- Corps JSON par défaut, sauf mention explicite (`multipart/form-data`)
+- Les erreurs applicatives utilisent des clés métier/i18n
+
 ## Auth
 
- Méthode | Route | Description |
+| Méthode | Route | Description |
 |---|---|---|
 | POST | /api/auth/register | Inscription classique |
 | POST | /api/auth/login | Connexion, retourne un JWT |
-| GET | /api/auth/oauth/:provider | Redirection OAuth (google, github, 42) |
+| GET | /api/auth/oauth/:provider | Redirection OAuth (`google`, `github`, `42`) |
 | GET | /api/auth/oauth/:provider/callback | Callback OAuth, retourne un JWT |
 
-## Users and profile
+## Utilisateurs et profil
 
 | Méthode | Route | Description |
 |---|---|---|
 | GET | /api/users/me | Profil de l'utilisateur connecté |
 | PATCH | /api/users/me | Modifier son profil (username, langue) |
-| POST | /api/users/me/avatar | Upload d'avatar (multipart/form-data) |
+| POST | /api/users/me/avatar | Upload d'avatar (`multipart/form-data`) |
 | GET | /api/users/:id | Profil public d'un joueur |
 | GET | /api/users/:id/stats | Stats WPM, précision, historique des courses |
-| GET | /api/users/search?q= | Recherche de joueurs par username (avec pagination) |
+| GET | /api/users/search?q= | Recherche paginée par username |
 
-## Friends
+## Amis
 
 | Méthode | Route | Description |
 |---|---|---|
@@ -31,9 +40,9 @@
 
 | Méthode | Route | Description |
 |---|---|---|
-| GET | /api/leaderboard | Top joueurs triés par WPM moyen (paginé) |
+| GET | /api/leaderboard | Classement global trié par WPM moyen (paginé) |
 
-## Match
+## Matchs
 
 | Méthode | Route | Description |
 |---|---|---|
