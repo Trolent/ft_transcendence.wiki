@@ -1,5 +1,3 @@
-# Auth & Sécurité Backend
-
 ## Stack
 
 - **NestJS** — framework backend
@@ -8,7 +6,9 @@
 - **JWT (passport-jwt)** — authentification sans session
 - **@nestjs/throttler** — rate limiting
 
----
+## Objectif
+
+Documenter le flux d'authentification et les garanties de sécurité appliquées côté backend.
 
 ## Flux d'authentification
 
@@ -32,7 +32,7 @@ Client → ValidationPipe (DTO) → AuthController → AuthService → UsersServ
 1. `UsersService.findByEmail(email, true)` récupère le user **avec** son hash
 2. `bcrypt.compare()` compare le mot de passe entré avec le hash stocké
 3. Si valide → JWT signé avec `{ sub: userId }` uniquement
-4. Token retourné : `{ access_token: "..." }`
+4. Token retourné: `{ access_token: "..." }`
 
 ### Routes protégées
 
@@ -43,8 +43,6 @@ Client (Authorization: Bearer <token>)
   → UsersService.findById() ← charge le user frais depuis la BDD
   → Controller (@CurrentUser() user: SafeUser)
 ```
-
----
 
 ## Sécurité
 
@@ -75,8 +73,6 @@ Client (Authorization: Bearer <token>)
 - Protégé nativement par Prisma via requêtes paramétrées
 - Ne jamais utiliser `$queryRaw` avec des données utilisateur non sanitisées
 
----
-
 ## Structure des fichiers
 
 ```
@@ -102,8 +98,6 @@ src/
     prisma.service.ts      — wrapper PrismaClient + connexion
     prisma.module.ts       — module global
 ```
-
----
 
 ## Variables d'environnement requises
 
