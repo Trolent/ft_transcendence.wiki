@@ -1,5 +1,3 @@
-# Models
-
 ### User
 
 | Champ | Type | Notes |
