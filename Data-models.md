@@ -1,4 +1,4 @@
-### User
+## User
 
 | Champ | Type | Notes |
 |---|---|---|
@@ -11,7 +11,7 @@
 | status | Enum (ONLINE, IN_GAME, OFFLINE) | défaut : OFFLINE |
 | createdAt / updatedAt | DateTime | auto |
 
-### OAuthAccount
+## OAuthAccount
 
 | Champ | Type | Notes |
 |---|---|---|
@@ -20,7 +20,7 @@
 | providerId | String | ID retourné par le provider |
 | userId | FK → User | cascade delete |
 
-### Friendship
+## Friendship
 
 | Champ | Type | Notes |
 |---|---|---|
@@ -30,7 +30,7 @@
 | status | Enum (PENDING, ACCEPTED, BLOCKED) | défaut : PENDING |
 | createdAt | DateTime | |
 
-### Message
+## Message
 
 | Champ | Type | Notes |
 |---|---|---|
@@ -40,7 +40,7 @@
 | receiverId | Integer | |
 | sentAt | DateTime | |
 
-### Match
+## Match
 
 | Champ | Type | Notes |
 |---|---|---|
@@ -50,7 +50,7 @@
 | endedAt | DateTime nullable | null si en cours |
 | status | Enum (WAITING, IN_PROGRESS, FINISHED, CANCELLED) | |
 
-### Match result
+## Match result
 
 | Champ | Type | Notes |
 |---|---|---|
