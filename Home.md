@@ -4,13 +4,11 @@
 
 Jeu de frappe multijoueur en temps réel, avec backend NestJS, frontend React et infrastructure Docker.
 
-## Nav
-
-- [Developer guidelines](./Developer-guidelines) — conventions de code, règles d'équipe et workflow Git
-- [API routes](./API-routes) — routes HTTP exposées et conventions d'API
-- [Auth](./Auth.md) — flux d'authentification et sécurité
-- [Data models](./Data-models.md) — modèles métiers et schéma de données
-- [Design](./Design.md) — palette et documentation des composants UI
+- [Developer](./Developer) — conventions de code, règles d'équipe et workflow Git
+- [API](./API) — API routes
+- [Auth](./Auth) — flux d'authentification et sécurité
+- [Data](./Data) — data models
+- [Design](./Design) — palette et documentation des composants UI
 
 ## Features
 
