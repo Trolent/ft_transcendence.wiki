@@ -1,12 +1,3 @@
-> Cette page référence les routes HTTP exposées par le backend.
-
-## Conventions
-
-- Préfixe API: `/api`
-- Authentification: `Authorization: Bearer <jwt>` pour les routes protégées
-- Corps JSON par défaut, sauf mention explicite (`multipart/form-data`)
-- Les erreurs applicatives utilisent des clés métier/i18n
-
 ## Auth
 
 | Méthode | Route | Description |
