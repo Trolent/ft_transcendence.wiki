@@ -205,7 +205,7 @@ color palette, typography, and icons (minimum: 10 reusable components).
 - profile page
 - achievements complete frontend implementation, fix on backend
 - status system websocket frontend, fix on backend, context
-- chat websocket
+- chat websocket implementation on frontend, UI/UX
 - github: set up actions CI, review PR, merge and solve conflicts
 - misc fixes and adding small features on backend
 - migration db, edit scheme
