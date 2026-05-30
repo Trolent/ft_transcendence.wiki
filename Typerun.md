@@ -70,7 +70,7 @@ Made in Typescript
 
 ### User
 
-| Champ | Type | Notes |
+| Field | Type | Notes |
 |---|---|---|
 | id | Integer PK | auto-incrémenté |
 | username | String unique | |
@@ -83,7 +83,7 @@ Made in Typescript
 
 ### OAuthAccount
 
-| Champ | Type | Notes |
+| Field | Type | Notes |
 |---|---|---|
 | id | Integer PK | |
 | provider | String |  |
@@ -92,7 +92,7 @@ Made in Typescript
 
 ### Friendship
 
-| Champ | Type | Notes |
+| Field | Type | Notes |
 |---|---|---|
 | id | Integer PK | |
 | initiatorId | FK → User | |
@@ -102,7 +102,7 @@ Made in Typescript
 
 ### Message
 
-| Champ | Type | Notes |
+| Field | Type | Notes |
 |---|---|---|
 | id | Integer PK | |
 | content | String | |
@@ -112,7 +112,7 @@ Made in Typescript
 
 ### Match
 
-| Champ | Type | Notes |
+| Field | Type | Notes |
 |---|---|---|
 | id | Integer PK | |
 | textSnippet | String | |
@@ -122,7 +122,7 @@ Made in Typescript
 
 ### Match result
 
-| Champ | Type | Notes |
+| Field | Type | Notes |
 |---|---|---|
 | id | Integer PK | |
 | matchId | FK → Match | |
