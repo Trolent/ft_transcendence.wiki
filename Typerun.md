@@ -47,6 +47,15 @@ Made in Typescript
 
 >list of features, who worked on what, brief description of feature
 
+- Game: singleplayer and multiplayer
+- Friends: accept/decline requests, view list of friends
+- Chat: real-time chat with history using websocket (+ notification)
+- Leaderboard: sorting, filters
+- Search
+- Settings: change password, e-mail, set default language
+- Status
+- Profile : avatar, bio, statistics, achievements, XP, history 
+
 ## Modules
 
 > List of chosen modules, Justification for each module choice (especially custom), how each module was implemented, who worked on what. Calcul points (major, minor)
@@ -64,6 +73,8 @@ other.
 - support for multiple languages (en, fr, es)
 - Custom-made design system with reusable components, including a proper
 color palette, typography, and icons (minimum: 10 reusable components).
+- Support for additional browsers. (peut-être)
+- Custom module: (peut-être)
 
 ## Individual contributions
 
