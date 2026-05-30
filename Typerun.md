@@ -1,4 +1,4 @@
-# Typerace
+# Typerun
 
 *This project has been created as part of the 42 curriculum by akdovlet, axbaudri, jbergero, kpires,  trolland.*
 
