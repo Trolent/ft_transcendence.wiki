@@ -52,11 +52,51 @@ Made in Typescript
 
 ## Individual contributions
 
-- kpires : bootstrap backend (creating routes for all features, set up nestJS), prisma, auth on backend, i18n
-- jbergero : bootstrap frontend (router, components, create pages, structure), design reusable components, status on frontend, chat on frontend, auth on frontend, api calls, review code, profile, friends system, achievements frontend and migration db
-- akdovlet : game, review code
-- trolland : devops (docker), search module, set up communication and organize (discord, trello) for the team, profile
-- axbaudri : settings, footer, privacy, terms
+### axbaudri
+
+- settings: page, api patch request
+- privacy and terms page content
+- footer
+- UX tester
+
+### akdovlet
+
+- game engine
+- design game components
+- bots with randomized wpm
+- multiplayer matchmaking and logic
+- server-side anti-cheat
+
+### jbergero
+
+- frontend : bootstrap frontend (react, vite, tailwind), design system, reusable components, layout, set up router
+- complete auth implementation on frontend
+- profile page
+- status system websocket frontend, fix on backend, context
+- chat websocket
+- github: set up actions CI, review PR, merge and solve conflicts
+- misc fixes and adding small features on backend
+- migration db, edit scheme
+
+### kpires
+
+- bootstrap backend (nestjs)
+- set up prisma
+- websocket chat backend, status
+- status backend
+- github: review PR and issues
+- OAUTH 42 complete implementation
+- swagger, asyncAPI docs
+
+### trolland
+
+- set up discord, github bots
+- initial project setup
+- devops : docker
+- seed script
+- paginated search bar (filters)
+- misc fixes
+
 
 >Detailed breakdown of what each member did, what difficulties they faced
 
