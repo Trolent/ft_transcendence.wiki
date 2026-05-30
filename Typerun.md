@@ -92,6 +92,7 @@ Made in Typescript
 - Game statistics and match history
 - Implement a complete web-based game where users can play against each
 other.
+- Advanced search
 - A gamification system to reward users for their actions
 - Multiplayer game (more than two players)
 - Use an ORM for the database
@@ -102,6 +103,8 @@ color palette, typography, and icons (minimum: 10 reusable components).
 - Custom module: (peut-être)
 
 ## Individual contributions
+
+>Detailed breakdown of what each member did, what difficulties they faced
 
 ### axbaudri
 
@@ -150,6 +153,4 @@ color palette, typography, and icons (minimum: 10 reusable components).
 - paginated search bar (filters)
 - misc fixes
 
-
->Detailed breakdown of what each member did, what difficulties they faced
 
