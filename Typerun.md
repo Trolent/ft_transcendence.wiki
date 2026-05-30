@@ -14,6 +14,31 @@ for 42 group project transcendence
 
 > Compilation, execution, installation instructions. Prerequesites. Step by step guide.
 
+### Prerequisites
+
+- Docker
+- Docker compose
+
+### Setup
+
+1. clone repo
+2. copy env file and fill up
+3. generate ssl certification
+
+### Run
+
+```bash
+make
+```
+
+Dev mode
+```bash
+make dev
+```
+
+> peut-être lister tous les make !!
+
+
 ## Ressources
 
 > Docs, AI usage
