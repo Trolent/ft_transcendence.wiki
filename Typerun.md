@@ -68,6 +68,40 @@ Made in Typescript
 - Docker et docker-compose
 - Postgresql : why it was chosen?
 
+## Features
+
+>list of features, who worked on what, brief description of feature
+
+- Game: singleplayer and multiplayer
+- Friends: accept/decline requests, view list of friends
+- Chat: real-time chat with history using websocket (+ notification)
+- Leaderboard: sorting, filters
+- Search
+- Settings: change password, e-mail, set default language
+- Status
+- Profile : avatar, bio, statistics, achievements, XP, history 
+
+## Modules
+
+> List of chosen modules, Justification for each module choice (especially custom), how each module was implemented, who worked on what. Calcul points (major, minor)
+
+- Use a frontend framework (React)
+- Use a backend framework (NestJS)
+- Allow users to interact with other users. (basic chat, profile, friends)
+- Standard user management and authentication.
+- Game statistics and match history
+- Implement a complete web-based game where users can play against each
+other.
+- Advanced search
+- A gamification system to reward users for their actions
+- Multiplayer game (more than two players)
+- Use an ORM for the database
+- support for multiple languages (en, fr, es)
+- Custom-made design system with reusable components, including a proper
+color palette, typography, and icons (minimum: 10 reusable components).
+- Support for additional browsers. (peut-être)
+- Custom module: (peut-être)
+
 ## Database schema
 
 >Visual representation of tables, key fields, data types
@@ -144,40 +178,6 @@ Made in Typescript
 | nbBots | Int nullable | |
 | position | Integer nullable | final rank |
 | finishedAt | DateTime nullable | |
-
-## Features
-
->list of features, who worked on what, brief description of feature
-
-- Game: singleplayer and multiplayer
-- Friends: accept/decline requests, view list of friends
-- Chat: real-time chat with history using websocket (+ notification)
-- Leaderboard: sorting, filters
-- Search
-- Settings: change password, e-mail, set default language
-- Status
-- Profile : avatar, bio, statistics, achievements, XP, history 
-
-## Modules
-
-> List of chosen modules, Justification for each module choice (especially custom), how each module was implemented, who worked on what. Calcul points (major, minor)
-
-- Use a frontend framework (React)
-- Use a backend framework (NestJS)
-- Allow users to interact with other users. (basic chat, profile, friends)
-- Standard user management and authentication.
-- Game statistics and match history
-- Implement a complete web-based game where users can play against each
-other.
-- Advanced search
-- A gamification system to reward users for their actions
-- Multiplayer game (more than two players)
-- Use an ORM for the database
-- support for multiple languages (en, fr, es)
-- Custom-made design system with reusable components, including a proper
-color palette, typography, and icons (minimum: 10 reusable components).
-- Support for additional browsers. (peut-être)
-- Custom module: (peut-être)
 
 ## Individual contributions
 
