@@ -52,6 +52,10 @@ make dev
 
 ### AI usage
 
+- summarise documentation
+- help fixing bug
+- redact internal documentations
+- repetitive tasks
 
 ## Technical stack
 
