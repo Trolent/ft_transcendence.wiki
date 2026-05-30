@@ -87,6 +87,7 @@ Made in Typescript
 - github: review PR and issues
 - OAUTH 42 complete implementation
 - swagger, asyncAPI docs
+- fix responsiveness issues on frontend
 
 ### trolland
 
