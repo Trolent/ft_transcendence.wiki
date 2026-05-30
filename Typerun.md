@@ -68,6 +68,72 @@ Made in Typescript
 
 >Visual representation of tables, key fields, data types
 
+### User
+
+| Champ | Type | Notes |
+|---|---|---|
+| id | Integer PK | auto-incrémenté |
+| username | String unique | |
+| email | String unique | |
+| passwordHash | String nullable | null si OAuth uniquement |
+| avatarUrl | String nullable | servi via `/uploads` |
+| language | Enum (EN, FR, ES) | défaut : EN |
+| status | Enum (ONLINE, IN_GAME, OFFLINE) | défaut : OFFLINE |
+| createdAt / updatedAt | DateTime | auto |
+
+### OAuthAccount
+
+| Champ | Type | Notes |
+|---|---|---|
+| id | Integer PK | |
+| provider | String |  |
+| providerId | String | |
+| userId | FK → User | cascade delete |
+
+### Friendship
+
+| Champ | Type | Notes |
+|---|---|---|
+| id | Integer PK | |
+| initiatorId | FK → User | |
+| receiverId | FK → User | |
+| status | Enum (PENDING, ACCEPTED, BLOCKED) | default: PENDING |
+| createdAt | DateTime | |
+
+### Message
+
+| Champ | Type | Notes |
+|---|---|---|
+| id | Integer PK | |
+| content | String | |
+| senderId | FK → User | |
+| receiverId | Integer | |
+| sentAt | DateTime | |
+
+### Match
+
+| Champ | Type | Notes |
+|---|---|---|
+| id | Integer PK | |
+| textSnippet | String | |
+| startedAt | DateTime | |
+| endedAt | DateTime nullable | |
+| status | Enum (WAITING, IN_PROGRESS, FINISHED, CANCELLED) | |
+
+### Match result
+
+| Champ | Type | Notes |
+|---|---|---|
+| id | Integer PK | |
+| matchId | FK → Match | |
+| userId | FK → User | |
+| wpm | Float nullable | calc on backend |
+| accuracy | Float nullable | calc on backend |
+| nbPlayers | Int nullable | total users+guests without bots, calc on backend |
+| nbBots | Int nullable | |
+| position | Integer nullable | final rank |
+| finishedAt | DateTime nullable | |
+
 ## Features
 
 >list of features, who worked on what, brief description of feature
