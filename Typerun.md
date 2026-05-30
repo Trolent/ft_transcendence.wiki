@@ -7,6 +7,8 @@
 > Goals and overview of the project.
 > Description of the app
 
+Multiplayer real-time typing game
+
 ## Instructions
 
 > Compilation, execution, installation instructions. Prerequesites. Step by step guide.
