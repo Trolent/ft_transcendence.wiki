@@ -8,6 +8,7 @@
 > Description of the app
 
 Multiplayer real-time typing game
+for 42 group project transcendence
 
 ## Instructions
 
@@ -50,6 +51,20 @@ Made in Typescript
 
 > List of chosen modules, Justification for each module choice (especially custom), how each module was implemented, who worked on what. Calcul points (major, minor)
 
+- Use a frontend framework (React)
+- Use a backend framework (NestJS)
+- Allow users to interact with other users. (basic chat, profile, friends)
+- Standard user management and authentication.
+- Game statistics and match history
+- Implement a complete web-based game where users can play against each
+other.
+- A gamification system to reward users for their actions
+- Multiplayer game (more than two players)
+- Use an ORM for the database
+- support for multiple languages (en, fr, es)
+- Custom-made design system with reusable components, including a proper
+color palette, typography, and icons (minimum: 10 reusable components).
+
 ## Individual contributions
 
 ### axbaudri
@@ -72,6 +87,7 @@ Made in Typescript
 - frontend : bootstrap frontend (react, vite, tailwind), design system, reusable components, layout, set up router
 - complete auth implementation on frontend
 - profile page
+- achievements complete frontend implementation, fix on backend
 - status system websocket frontend, fix on backend, context
 - chat websocket
 - github: set up actions CI, review PR, merge and solve conflicts
