@@ -94,6 +94,13 @@ Made in Typescript
 | providerId | String | |
 | userId | FK → User | cascade delete |
 
+
+### Achievements
+
+| Field | Type | Notes |
+|---|---|---|
+| | | |
+
 ### Friendship
 
 | Field | Type | Notes |
