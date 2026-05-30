@@ -51,7 +51,7 @@ Made in Typescript
 ## Individual contributions
 
 - kpires : bootstrap backend (creating routes for all features, set up nestJS), prisma, auth on backend, i18n
-- jbergero : bootstrap frontend (router, components, create pages, structure), design reusable components, status on frontend, chat on frontend, auth on frontend, api calls, review code, profile, friends system
+- jbergero : bootstrap frontend (router, components, create pages, structure), design reusable components, status on frontend, chat on frontend, auth on frontend, api calls, review code, profile, friends system, achievements frontend and migration db
 - akdovlet : game, review code
 - trolland : devops (docker), search module, set up communication and organize (discord, trello) for the team, profile
 - axbaudri : settings, footer, privacy, terms
