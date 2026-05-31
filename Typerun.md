@@ -1,3 +1,5 @@
+> ⚠️ ne pas utiliser d'IA sur cette page
+
 *This project has been created as part of the 42 curriculum by akdovlet, axbaudri, jbergero, kpires,  trolland.*
 
 # Typerun
