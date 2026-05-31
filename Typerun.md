@@ -50,6 +50,7 @@ make dev
 - Docker cheatsheet link
 - Git cheatsheet link
 - w3schools : https://www.w3schools.com/css/css_tooltip.asp
+- tailwind documentation
 
 ### AI usage
 
