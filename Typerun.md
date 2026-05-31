@@ -49,6 +49,7 @@ make dev
 - React cheatsheet link
 - Docker cheatsheet link
 - Git cheatsheet link
+- w3schools : https://www.w3schools.com/css/css_tooltip.asp
 
 ### AI usage
 
