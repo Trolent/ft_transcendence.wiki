@@ -40,6 +40,26 @@ make dev
 
 > peut-être lister tous les make !!
 
+| Command | Description |
+|---|---|
+| `make` / `make all` | Checks `.env`, updates `/etc/hosts`, then starts containers in production mode |
+| `make up` | Builds and starts containers in production mode (detached) |
+| `make dev` | Builds and starts containers in development mode + launches Prisma Studio |
+| `make down` | Stops and removes containers |
+| `make re` | Restarts in prod (`down` → `hosts` → `up`) |
+| `make redev` | Restarts in dev (`down` → `dev`) |
+| `make clean` | `down` + removes volumes and local images |
+| `make fclean` | `clean` + `docker system prune` (removes everything: images, cache, volumes) |
+| `make logs` | Streams container logs in production |
+| `make ps` | Lists container status |
+| `make hosts` | Adds `127.0.0.1 <DOMAIN>` to `/etc/hosts` if not already present |
+| `make home` | Opens `https://<DOMAIN>` in the browser |
+| `make prisma` | (Re)launches Prisma Studio on port `5555` inside the backend container |
+| `make trust-cert` | Copies and installs the nginx self-signed SSL certificate into the system store |
+| `make seed` | Seeds the database with sample data |
+| `make seedstress` | Seeds the database with a large dataset (stress test) |
+| `make seedclean` | Resets the database via `prisma migrate reset` |
+
 
 ## Ressources
 
