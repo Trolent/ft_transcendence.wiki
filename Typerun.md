@@ -27,7 +27,9 @@ for 42 group project transcendence
 2. copy env file and fill up
 3. generate ssl certification
 
-### Run
+### Quick start (production)
+
+### Quick start (dev)
 
 ```bash
 make
@@ -37,6 +39,9 @@ Dev mode
 ```bash
 make dev
 ```
+
+
+copy `srcs/.env.example` to `srcs/.env` and fill in the values before running any `make` command.
 
 > peut-être lister tous les make !! ou seulement les plus importantes
 
