@@ -211,7 +211,7 @@ color palette, typography, and icons (minimum: 10 reusable components).
 * Docker environment setup (dev/prod) and shell deployment scripts
 * Internationalization (i18n) setup and complete frontend translations (EN/FR/ES)
 * Frontend UI/UX: responsive design fixes, navbar redesign, matrix rain home page, chat improvements, and blocking mobile devices on game pages
-* Frontend features: Leaderboard redesign (accuracy, filters), Profile page (history table, pagination), and conditional settings UI
+* Frontend features: Leaderboard redesign , Profile page (history table), and conditional settings UI
 * GitHub: PR and issue reviews
 
 ### trolland
