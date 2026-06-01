@@ -7,115 +7,79 @@
 - [ ] nettoyer les commandes makefile (peut-être mettre que les plus importantes ? dans un code block ou garder tableau ?)
 - [ ] pour instructions : Prerequisites, Getting started (dev), Production
 
-*This project has been created as part of the 42 curriculum by akdovlet, axbaudri, jbergero, kpires,  trolland.*
-
+*This project has been created as part of the 42 curriculum by akdovlet, axbaudri, jbergero, kpires, trolland.*
 # Typerun
-
 ## Description
 
-> Goals and overview of the project.
-> Description of the app
-
-Multiplayer real-time typing game
-for 42 group project transcendence
-
-## Instructions
-
-> Compilation, execution, installation instructions. Prerequesites. Step by step guide.
-
-### Prerequisites
-
-- Docker
-- Docker compose
-
-Copy `srcs/.env.example` to `srcs/.env` and fill in the values before running any `make` command.
-
-### Setup
-
-1. clone repo
-2. copy env file and fill up
-3. generate ssl certification
-
-### Quick start (dev)
-
-```bash
-make dev
-```
-
-### Production
-
-```bash
-make
-```
-
-### All commands
-
-> peut-être lister tous les make !! ou seulement les plus importantes
-
-| Command | Description |
-|---|---|
-| `make` / `make all` | Checks `.env`, updates `/etc/hosts`, then starts containers in production mode |
-| `make up` | Builds and starts containers in production mode (detached) |
-| `make dev` | Builds and starts containers in development mode + launches Prisma Studio |
-| `make down` | Stops and removes containers |
-| `make re` | Restarts in prod (`down` → `hosts` → `up`) |
-| `make redev` | Restarts in dev (`down` → `dev`) |
-| `make clean` | `down` + removes volumes and local images |
-| `make fclean` | `clean` + `docker system prune` (removes everything: images, cache, volumes) |
-| `make logs` | Streams container logs in production |
-| `make ps` | Lists container status |
-| `make hosts` | Adds `127.0.0.1 <DOMAIN>` to `/etc/hosts` if not already present |
-| `make home` | Opens `https://<DOMAIN>` in the browser |
-| `make prisma` | (Re)launches Prisma Studio on port `5555` inside the backend container |
-| `make trust-cert` | Copies and installs the nginx self-signed SSL certificate into the system store |
-| `make seed` | Seeds the database with sample data |
-| `make seedstress` | Seeds the database with a large dataset (stress test) |
-| `make seedclean` | Resets the database via `prisma migrate reset` |
-
-
-## Ressources
-
-> Docs, AI usage
-
-- React docs link
-- Vite docs link
-- Typescript cheatsheet link
-- React cheatsheet link
-- Docker cheatsheet link
-- Git cheatsheet link
-- w3schools : https://www.w3schools.com/css/css_tooltip.asp
-- tailwind documentation
-
-### AI usage
-
-- summarise documentation
-- help fixing bug
-- redact internal documentations
-- repetitive tasks
-
-## Technical stack
-
-Made in Typescript
-
-- Vite, ReactJS
-- NestJS
-- Prisma
-- Nginx
-- Docker et docker-compose
-- Postgresql : why it was chosen?
+Multiplayer real-time typing game built for the 42 group project ft_transcendence: full-stack web application using React, NestJS, PostgreSQL, Tailwind CSS, and Docker.
 
 ## Features
 
->list of features, who worked on what, brief description of feature
+* **Game:** singleplayer and multiplayer (2+ players), bots, matchmaking, anti-cheat
+* **Friends:** send, accept, and decline friend requests; view friends list
+* **Chat:** real-time direct messaging via WebSocket, with history and notifications
+* **Leaderboard:** sortable and filterable rankings with pagination
+* **Profile:** avatar, bio, statistics, achievements, match history
+* **Settings:** change password, email, and default language
+* **Status:** real-time status
 
-- Game: singleplayer and multiplayer
-- Friends: accept/decline requests, view list of friends
-- Chat: real-time chat with history using websocket (+ notification)
-- Leaderboard: sorting, filters
-- Search
-- Settings: change password, e-mail, set default language
-- Status
-- Profile : avatar, bio, statistics, achievements, XP, history 
+## Technical Stack
+
+Written in TypeScript.
+
+* **Frontend:** Vite, React
+* **Backend:** NestJS
+* **ORM:** Prisma
+* **Database:** PostgreSQL
+* **Reverse proxy:** Nginx
+* **Containerization:** Docker, Docker Compose
+
+## Instructions
+### Prerequisites
+
+* Docker
+* Docker Compose
+
+### Quick Start
+
+Copy `srcs/.env.example` to `srcs/.env` and fill in the values before running any make command.
+
+#### Development
+
+```
+make dev
+```
+
+Go to [http://localhost:5173/](http://localhost:5173/)
+
+#### Production
+
+```
+
+make hosts       # add typerun.io to /etc/hosts
+make trust-cert  # trust the self-signed certificate
+make             # build and start all containers
+```
+
+Go to ~[https://typerun.io/](https://typerun.io/)~ and accept the self-signed certificate.
+
+### Commands
+| **Command**     | **Description**                        |
+|-----------------|----------------------------------------|
+| make / make up  | Build and start in production mode     |
+| make dev        | Start in development mode              |
+| make down       | Stop all containers                    |
+| make re         | Rebuild in production mode             |
+| make redev      | Rebuild in development mode            |
+| make seed       | Seed the database with sample data     |
+| make seedstress | Seed with a large data sample          |
+| make seedclean  | Remove seed data                       |
+| make clean      | Clean build artifacts                  |
+| make fclean     | Full clean                             |
+| make logs       | Show container logs                    |
+| make ps         | List container statuses                |
+| make hosts      | Add 127.0.0.1 typerun.io to /etc/hosts |
+| make trust-cert | Trust the self-signed certificate      |
 
 ## Modules
 
@@ -138,132 +102,117 @@ color palette, typography, and icons (minimum: 10 reusable components).
 - Support for additional browsers. (peut-être)
 - Custom module: (peut-être)
 
-## Database schema
-
->Visual representation of tables, key fields, data types
-
+## Database Schema
 ### User
-
-| Field | Type | Notes |
-|---|---|---|
-| id | Integer PK | auto-incrémenté |
-| username | String unique | |
-| email | String unique | |
-| passwordHash | String nullable | null si OAuth uniquement |
-| avatarUrl | String nullable | servi via `/uploads` |
-| language | Enum (EN, FR, ES) | défaut : EN |
-| status | Enum (ONLINE, IN_GAME, OFFLINE) | défaut : OFFLINE |
-| createdAt / updatedAt | DateTime | auto |
-
+| **Field**             | **Type**                        |
+|-----------------------|---------------------------------|
+| id                    | Integer PK                      |
+| username              | String unique                   |
+| email                 | String unique                   |
+| passwordHash          | String?                         |
+| avatarUrl             | String?                         |
+| bio                   | String?                         |
+| language              | Enum (EN, FR, ES)               |
+| status                | Enum (ONLINE, IN_GAME, OFFLINE) |
+| createdAt / updatedAt | DateTime                        |
 ### OAuthAccount
-
-| Field | Type | Notes |
-|---|---|---|
-| id | Integer PK | |
-| provider | String |  |
-| providerId | String | |
-| userId | FK → User | cascade delete |
-
-
-### Achievements
-
-| Field | Type | Notes |
-|---|---|---|
-| | | |
-
+| **Field**  | **Type**   |
+|------------|------------|
+| id         | Integer PK |
+| provider   |            |
+| providerId |            |
+| userId     | FK → User  |
+### Achievement
+| **Field**   | **Type**      |
+|-------------|---------------|
+| id          | Integer PK    |
+| key         | String unique |
+| label       | String        |
+| description | String        |
+| icon        | String?       |
+### UserAchievement
+| **Field**     | **Type**                          |
+|---------------|-----------------------------------|
+| id            | Integer PK                        |
+| userId        | FK → User (cascade delete)        |
+| achievementId | FK → Achievement (cascade delete) |
+| unlockedAt    | DateTime                          |
 ### Friendship
-
-| Field | Type | Notes |
-|---|---|---|
-| id | Integer PK | |
-| initiatorId | FK → User | |
-| receiverId | FK → User | |
-| status | Enum (PENDING, ACCEPTED, BLOCKED) | default: PENDING |
-| createdAt | DateTime | |
-
+| **Field**   | **Type**   |
+|-------------|------------|
+| id          | Integer PK |
+| initiatorId | FK → User  |
+| receiverId  | FK → User  |
+| status      |            |
+| createdAt   | DateTime   |
 ### Message
-
-| Field | Type | Notes |
-|---|---|---|
-| id | Integer PK | |
-| content | String | |
-| senderId | FK → User | |
-| receiverId | Integer | |
-| sentAt | DateTime | |
-
+| **Field**  | **Type**                   |
+|------------|----------------------------|
+| id         | Integer PK                 |
+| content    | String                     |
+| senderId   | FK → User (cascade delete) |
+| receiverId | FK → User (cascade delete) |
+| sentAt     | DateTime                   |
 ### Match
+| **Field**   | **Type**                                         |
+|-------------|--------------------------------------------------|
+| id          | Integer PK                                       |
+| textSnippet | String                                           |
+| startedAt   | DateTime                                         |
+| endedAt     | DateTime?                                        |
+| status      | Enum (WAITING, IN_PROGRESS, FINISHED, CANCELLED) |
+### MatchResult
+| **Field**  | **Type**                    |
+|------------|-----------------------------|
+| id         | Integer PK                  |
+| matchId    | FK → Match (cascade delete) |
+| userId     | FK → User (cascade delete)  |
+| wpm        | Float?                      |
+| accuracy   | Float?                      |
+| nbPlayers  | Int?                        |
+| nbBots     | Int?                        |
+| position   | Int?                        |
+| finishedAt | DateTime?                   |
+## Individual Contributions
 
-| Field | Type | Notes |
-|---|---|---|
-| id | Integer PK | |
-| textSnippet | String | |
-| startedAt | DateTime | |
-| endedAt | DateTime nullable | |
-| status | Enum (WAITING, IN_PROGRESS, FINISHED, CANCELLED) | |
-
-### Match result
-
-| Field | Type | Notes |
-|---|---|---|
-| id | Integer PK | |
-| matchId | FK → Match | |
-| userId | FK → User | |
-| wpm | Float nullable | calc on backend |
-| accuracy | Float nullable | calc on backend |
-| nbPlayers | Int nullable | total users+guests without bots, calc on backend |
-| nbBots | Int nullable | |
-| position | Integer nullable | final rank |
-| finishedAt | DateTime nullable | |
-
-## Individual contributions
-
->Detailed breakdown of what each member did, what difficulties they faced
-
+> Detailed breakdown of what each member did, what difficulties they faced
 ### axbaudri
-
-- settings: page, api patch request
-- privacy and terms page content
-- footer
-- UX tester
+* Settings page and API PATCH request
+* Privacy and terms page content
+* Footer
+* UX testing
 
 ### akdovlet
-
-- game engine
-- design game components
-- bots with randomized wpm
-- multiplayer matchmaking and logic
-- server-side anti-cheat
+* Game engine
+* Game component design
+* Bots with randomized WPM
+* Multiplayer matchmaking and game logic
+* Server-side anti-cheat
 
 ### jbergero
-
-- frontend : bootstrap frontend (react, vite, tailwind), design system, reusable components, layout, set up router
-- complete auth implementation on frontend
-- profile page
-- achievements complete frontend implementation, fix on backend
-- status system websocket frontend, fix on backend, context
-- chat websocket implementation on frontend, UI/UX
-- github: set up actions CI, review PR, merge and solve conflicts
-- misc fixes and adding small features on backend
-- migration db, edit scheme
+* Frontend bootstrap (React, Vite, Tailwind), design system, reusable components, layout, router setup
+* Complete auth implementation on the frontend
+* Profile page
+* Achievements: full frontend implementation, backend fixes
+* Status system: WebSocket frontend, backend fixes, context
+* Chat: WebSocket frontend implementation, UI/UX
+* GitHub: CI actions setup, PR reviews, merges, conflict resolution
+* Miscellaneous backend fixes and small features
+* DB migrations and schema edits
 
 ### kpires
-
-- bootstrap backend (nestjs)
-- set up prisma
-- websocket chat backend, status
-- status backend
-- github: review PR and issues
-- OAUTH 42 complete implementation
-- swagger, asyncAPI docs
-- fix responsiveness issues on frontend
+* Backend bootstrap (NestJS)
+* Prisma setup
+* WebSocket chat and status backend
+* OAuth 42 complete implementation
+* Swagger and AsyncAPI documentation
+* Frontend responsiveness fixes
+* GitHub: PR and issue reviews
 
 ### trolland
-
-- set up discord, github bots
-- initial project setup
-- devops : docker
-- seed script
-- paginated search bar (filters)
-- misc fixes
-
-
+* Discord and GitHub bot setup
+* Initial project setup
+* DevOps: Docker
+* Seed scripts
+* Paginated search bar with filters
+* Miscellaneous fixes
