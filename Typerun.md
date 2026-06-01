@@ -28,27 +28,27 @@ for 42 group project transcendence
 - Docker
 - Docker compose
 
+Copy `srcs/.env.example` to `srcs/.env` and fill in the values before running any `make` command.
+
 ### Setup
 
 1. clone repo
 2. copy env file and fill up
 3. generate ssl certification
 
-### Quick start (production)
-
 ### Quick start (dev)
+
+```bash
+make dev
+```
+
+### Production
 
 ```bash
 make
 ```
 
-Dev mode
-```bash
-make dev
-```
-
-
-copy `srcs/.env.example` to `srcs/.env` and fill in the values before running any `make` command.
+### All commands
 
 > peut-être lister tous les make !! ou seulement les plus importantes
 
