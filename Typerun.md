@@ -201,16 +201,16 @@ color palette, typography, and icons (minimum: 10 reusable components).
 * DB migrations and schema edits
 
 ### kpires
-* Backend bootstrap (NestJS), JWT authentication, throttle rate limit, and security (Helmet, CORS)
+* Backend bootstrap (NestJS), JWT authentication, throttle rate limit, and security (Helmet, CORS, npm patches)
 * DB creation, Prisma setup with migrations and schema edits
-* Core REST API endpoints: auth, users, friends, leaderboard, settings, and achievements
-* Complete OAuth 42 implementation
-* WebSocket backend implementation for chat, status, and base game backend
+* Core REST API endpoints: auth, users, friends, leaderboard, settings, and achievements (with auto-unlock)
+* Complete OAuth 42 implementation with backup password support
+* WebSocket backend implementation for chat, status, and base game backend (with WS hardening and reconnection)
 * API documentation (Swagger UI and AsyncAPI viewer)
 * Avatar upload integration via Cloudinary
 * Docker environment setup (dev/prod) and shell deployment scripts
 * Internationalization (i18n) setup and complete frontend translations (EN/FR/ES)
-* Frontend UI/UX: responsive design fixes, navbar redesign, matrix rain home page, and chat improvements
+* Frontend UI/UX: responsive design fixes, navbar redesign, matrix rain home page, chat improvements, and blocking mobile devices on game pages
 * Frontend features: Leaderboard redesign (accuracy, filters), Profile page (history table, pagination), and conditional settings UI
 * GitHub: PR and issue reviews
 
