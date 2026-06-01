@@ -201,12 +201,17 @@ color palette, typography, and icons (minimum: 10 reusable components).
 * DB migrations and schema edits
 
 ### kpires
-* Backend bootstrap (NestJS)
-* Prisma setup
-* WebSocket chat and status backend
-* OAuth 42 complete implementation
-* Swagger and AsyncAPI documentation
-* Frontend responsiveness fixes
+* Backend bootstrap (NestJS), JWT authentication, throttle rate limit, and security (Helmet, CORS)
+* DB creation, Prisma setup with migrations and schema edits
+* Core REST API endpoints: auth, users, friends, leaderboard, settings, and achievements
+* Complete OAuth 42 implementation
+* WebSocket backend implementation for chat, status, and base game backend
+* API documentation (Swagger UI and AsyncAPI viewer)
+* Avatar upload integration via Cloudinary
+* Docker environment setup (dev/prod) and shell deployment scripts
+* Internationalization (i18n) setup and complete frontend translations (EN/FR/ES)
+* Frontend UI/UX: responsive design fixes, navbar redesign, matrix rain home page, and chat improvements
+* Frontend features: Leaderboard redesign (accuracy, filters), Profile page (history table, pagination), and conditional settings UI
 * GitHub: PR and issue reviews
 
 ### trolland
