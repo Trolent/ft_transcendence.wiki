@@ -1,4 +1,10 @@
-> ⚠️ ne pas utiliser d'IA sur cette page
+> ⚠️ brouillon
+> merci de garder le plan svp
+
+- [ ] nettoyer et verifier les tables  de schema database
+- [ ] verifier les contributions individuelles
+- [ ] nettoyer les commandes makefile (peut-être mettre que les plus importantes ? dans un code block ou garder tableau ?)
+- [ ] pour instructions : Prerequisites, Getting started (dev), Production
 
 *This project has been created as part of the 42 curriculum by akdovlet, axbaudri, jbergero, kpires,  trolland.*
 
