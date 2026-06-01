@@ -1,7 +1,7 @@
 > ⚠️ brouillon
 > merci de garder le plan svp
 
-- [ ] nettoyer et verifier les tables  de schema database
+- [ ] nettoyer et verifier les tables  de schema database (la column notes est peut-être pas utile ?)
 - [ ] verifier les contributions individuelles
 - [ ] nettoyer les commandes makefile (peut-être mettre que les plus importantes ? dans un code block ou garder tableau ?)
 - [ ] pour instructions : Prerequisites, Getting started (dev), Production
