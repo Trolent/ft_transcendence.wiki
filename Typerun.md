@@ -38,7 +38,7 @@ Dev mode
 make dev
 ```
 
-> peut-être lister tous les make !!
+> peut-être lister tous les make !! ou seulement les plus importantes
 
 | Command | Description |
 |---|---|
