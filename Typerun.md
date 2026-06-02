@@ -56,30 +56,40 @@ Go to [http://localhost:5173/](http://localhost:5173/)
 
 ```
 
-make hosts       # add typerun.io to /etc/hosts
+make hosts       # add $DOMAIN to /etc/hosts
 make trust-cert  # trust the self-signed certificate
 make             # build and start all containers
 ```
 
-Go to ~[https://typerun.io/](https://typerun.io/)~ and accept the self-signed certificate.
+The domain is set via `DOMAIN` in `srcs/.env`. Go to `https://$DOMAIN` and accept the self-signed certificate.
+
+### Cloud
+```
+make invade-the-web
+```
+
+Exposes the app publicly via Cloudflare Tunnel. The URL is set via `CLOUDFLARE_DOMAIN` in `srcs/.env`. Go to `https://$CLOUDFLARE_DOMAIN`.
+
 
 ### Commands
-| **Command**     | **Description**                        |
-|-----------------|----------------------------------------|
-| make / make up  | Build and start in production mode     |
-| make dev        | Start in development mode              |
-| make down       | Stop all containers                    |
-| make re         | Rebuild in production mode             |
-| make redev      | Rebuild in development mode            |
-| make seed       | Seed the database with sample data     |
-| make seedstress | Seed with a large data sample          |
-| make seedclean  | Remove seed data                       |
-| make clean      | Clean build artifacts                  |
-| make fclean     | Full clean                             |
-| make logs       | Show container logs                    |
-| make ps         | List container statuses                |
-| make hosts      | Add 127.0.0.1 typerun.io to /etc/hosts |
-| make trust-cert | Trust the self-signed certificate      |
+| **Command**            | **Description**                        |
+|------------------------|----------------------------------------|
+| make / make up         | Build and start in production mode     |
+| make dev               | Start in development mode              |
+| make invade-the-web    | Start in cloud mode                    |
+| make down              | Stop all containers                    |
+| make re                | Rebuild in production mode             |
+| make re-dev            | Rebuild in development mode            |
+| make re-invade-the-web | Rebuild in cloud mode                  |
+| make seed              | Seed the database with sample data     |
+| make seedstress        | Seed with a large data sample          |
+| make seedclean         | Remove seed data                       |
+| make clean             | Clean build artifacts                  |
+| make fclean            | Full clean                             |
+| make logs              | Show container logs                    |
+| make ps                | List container statuses                |
+| make hosts             | Add 127.0.0.1 $DOMAIN to /etc/hosts    |
+| make trust-cert        | Trust the self-signed certificate      |
 
 ## Modules
 
