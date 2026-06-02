@@ -63,7 +63,7 @@ make             # build and start all containers
 
 The domain is set via `DOMAIN` in `srcs/.env`. Go to `https://$DOMAIN` and accept the self-signed certificate.
 
-### Cloud
+#### Cloud
 ```
 make invade-the-web
 ```
