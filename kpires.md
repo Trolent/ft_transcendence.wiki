@@ -223,7 +223,7 @@ The URL is set via `CLOUDFLARE_DOMAIN` in `srcs/.env`. Go to `https://$CLOUDFLAR
 * Frontend features: Leaderboard redesign, profile page (history table), and conditional settings UI (oauth password)
 * GitHub: PR and issue reviews
 
-**Challenge:** WebSockets were a concept I understood in theory, but putting them into practice with NestJS turned out to be a whole different story — authentication, event handling, room management, and reconnection all had to be figured out from scratch. Working through the official docs and a lot of trial and error, I eventually built a real-time layer that powers the chat, game, and status features. It was one of the most rewarding parts of the project.
+**Challenge:** WebSockets were a concept i understood in theory, but putting them into practice with NestJS turned out to be a whole different story: authentication, event handling, room management, and reconnection all had to be figured out from scratch. Working through the official docs and a lot of trial and error, i eventually built a real-time layer that powers the chat, game, and status features. It was one of the most rewarding parts of the project.
 
 ### trolland
 
