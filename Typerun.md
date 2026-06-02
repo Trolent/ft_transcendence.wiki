@@ -99,6 +99,10 @@ make if/else structure in Typescript : https://stackoverflow.com/questions/38810
 
 Manage font size : https://tailwindcss.com/docs/font-size
 
+## Project Management
+
+Used tools for project management : Trello
+The meetings took place in a Discord channel.
 
 ## Modules
 
