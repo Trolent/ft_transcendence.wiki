@@ -229,7 +229,9 @@ The URL is set via `CLOUDFLARE_DOMAIN` in `srcs/.env`. Go to `https://$CLOUDFLAR
 - [devhints.io cheatsheets](https://devhints.io/)
 - [quickref.ME cheatsheets](https://quickref.me/)
 - [w3schools](https://www.w3schools.com/)
+- [patterncraft](https://patterncraft.fun/): background
 - [tailwind CSS documentation](https://tailwindcss.com/docs/)
+- inspiration pour le matrixRain ???
 
 **AI usage**
 
