@@ -13,6 +13,8 @@
 
 Multiplayer real-time typing game built for the 42 group project ft_transcendence: full-stack web application using React, NestJS, PostgreSQL, Tailwind CSS, and Docker.
 
+
+
 ## Features
 
 * **Game:** singleplayer and multiplayer (2+ players), bots, matchmaking, anti-cheat
@@ -90,6 +92,13 @@ Exposes the app publicly via Cloudflare Tunnel. The URL is set via `CLOUDFLARE_D
 | make ps                | List container statuses                |
 | make hosts             | Add 127.0.0.1 $DOMAIN to /etc/hosts    |
 | make trust-cert        | Trust the self-signed certificate      |
+
+## Resources
+
+make if/else structure in Typescript : https://stackoverflow.com/questions/38810843/how-can-i-write-an-else-if-structure-using-react-jsx-the-ternary-is-not-expr
+
+Manage font size : https://tailwindcss.com/docs/font-size
+
 
 ## Modules
 
