@@ -129,9 +129,10 @@ Go to ~[https://typerun.io/](https://typerun.io/)~ and accept the self-signed ce
 | Web-Based Game | Major | 2 | Real-time typing game with matchmaking | akdovlet |
 | Multiplayer (>2 Players) | Major | 2 | Multi-user synchronized races | akdovlet |
 | Gamification System | Minor | 1 | Achievement system and progression tracking | jbergero, kpires |
-| Anti-Cheat System (Custom) | Custom | 1 | Server-side validation of game actions | akdovlet |
+| Anti-Cheat System (Custom) | Minor | 1 | Server-side validation of game actions | akdovlet |
+| Public Web Access via Cloudflare Tunnel | Minor | 1 | Securely exposes the application through a public domain with HTTPS without requiring port forwarding | trolland |
 
-**Gaming & Experience subtotal: 6 points**
+**Gaming & Experience subtotal: 7 points**
 
 ---
 
@@ -142,9 +143,9 @@ Go to ~[https://typerun.io/](https://typerun.io/)~ and accept the self-signed ce
 | Web | 9 |
 | Accessibility & Internationalization | 2 |
 | User Management | 4 |
-| Gaming & Experience | 6 |
+| Gaming & Experience | 7 |
 
-**TOTAL: 21 points**
+**TOTAL: 22 points**
 
 ## Database Schema
 ### User
@@ -262,6 +263,7 @@ Go to ~[https://typerun.io/](https://typerun.io/)~ and accept the self-signed ce
 * Discord and GitHub automation setup
 * Initial project setup
 * DevOps: Docker environment setup (dev/prod) and shell deployment scripts
+* Cloudflare Tunnel integration for public access
 * Database seed system
 * Reusable paginated search bar with filters
 * Miscellaneous fixes
