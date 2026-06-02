@@ -83,24 +83,68 @@ Go to ~[https://typerun.io/](https://typerun.io/)~ and accept the self-signed ce
 
 ## Modules
 
-> List of chosen modules, Justification for each module choice (especially custom), how each module was implemented, who worked on what. Calcul points (major, minor)
+### Web
 
-- Use a frontend framework (React)
-- Use a backend framework (NestJS)
-- Allow users to interact with other users. (basic chat, profile, friends)
-- Standard user management and authentication.
-- Game statistics and match history
-- Implement a complete web-based game where users can play against each
-other.
-- Advanced search
-- A gamification system to reward users for their actions
-- Multiplayer game (more than two players)
-- Use an ORM for the database
-- support for multiple languages (en, fr, es)
-- Custom-made design system with reusable components, including a proper
-color palette, typography, and icons (minimum: 10 reusable components).
-- Support for additional browsers. (peut-être)
-- Custom module: (peut-être)
+| Module | Type | Points | Implementation | Contributors |
+|--------|------|--------|----------------|--------------|
+| Frontend Framework (React) | Minor | 1 | SPA with React, Vite, TypeScript, reusable components, routing and state management | jbergero |
+| Backend Framework (NestJS) | Minor | 1 | REST API, authentication, validation, WebSocket gateways | kpires |
+| Real-time Communication (WebSockets) | Major | 2 | Used for chat, matchmaking, and game synchronization | akdovlet, jbergero, kpires |
+| User Interaction System | Major | 2 | Friends system, chat, profiles, presence system | jbergero, kpires |
+| ORM (Prisma) | Minor | 1 | Type-safe database schema and migrations | kpires |
+| Design System | Minor | 1 | Reusable UI components, design tokens, typography, icons | jbergero |
+| Advanced Search | Minor | 1 | Paginated search with filters | trolland |
+
+**Web subtotal: 9 points**
+
+---
+
+### Accessibility & Internationalization
+
+| Module | Type | Points | Implementation | Contributors |
+|--------|------|--------|----------------|--------------|
+| Internationalization (EN/FR/ES) | Minor | 1 | Full i18n support across frontend and backend | kpires |
+| Additional Browser Support | Minor | 1 | Tested on Chromium and Firefox browsers | Team |
+
+**Accessibility & Internationalization subtotal: 2 points**
+
+---
+
+### User Management
+
+| Module | Type | Points | Implementation | Contributors |
+|--------|------|--------|----------------|--------------|
+| Standard User Management | Major | 2 | Authentication, account settings, password management | kpires |
+| OAuth 42 Authentication | Minor | 1 | OAuth 2.0 login with 42 provider | kpires |
+| Game Statistics & Match History | Minor | 1 | WPM tracking, accuracy, match history | jbergero, kpires |
+
+**User Management subtotal: 4 points**
+
+---
+
+### Gaming & Experience
+
+| Module | Type | Points | Implementation | Contributors |
+|--------|------|--------|----------------|--------------|
+| Web-Based Game | Major | 2 | Real-time typing game with matchmaking | akdovlet |
+| Multiplayer (>2 Players) | Major | 2 | Multi-user synchronized races | akdovlet |
+| Gamification System | Minor | 1 | Achievement system and progression tracking | jbergero, kpires |
+| Anti-Cheat System (Custom) | Custom | 1 | Server-side validation of game actions | akdovlet |
+
+**Gaming & Experience subtotal: 6 points**
+
+---
+
+## Final Total
+
+| Category | Points |
+|----------|--------|
+| Web | 9 |
+| Accessibility & Internationalization | 2 |
+| User Management | 4 |
+| Gaming & Experience | 6 |
+
+**TOTAL: 21 points**
 
 ## Database Schema
 ### User
@@ -215,9 +259,10 @@ color palette, typography, and icons (minimum: 10 reusable components).
 * GitHub: PR and issue reviews
 
 ### trolland
-* Discord and GitHub bot setup
+* Discord and GitHub automation setup
 * Initial project setup
-* DevOps: Docker
-* Seed scripts
-* Paginated search bar with filters
+* DevOps: Docker environment setup (dev/prod) and shell deployment scripts
+* Database seed system
+* Reusable paginated search bar with filters
 * Miscellaneous fixes
+* GitHub: PR and issue reviews
