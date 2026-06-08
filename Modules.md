@@ -1,1 +1,0 @@
-> Détailler ici les modules choisis
